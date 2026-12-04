@@ -39,4 +39,4 @@ I build software with a language model inside it, and the checks that tell you w
 
 ## 📫 Contact
 
-You can reach me at [![Email](https://img.shields.io/badge/Email-lleming1003%40gmail.com-2446C7?style=flat-square&logo=gmail&logoColor=white&labelColor=1D2733)](mailto:lleming1003@gmail.com). I'm happy to talk about any project here, including a walkthrough of the private ones.
+You can reach me at [![Email](https://img.shields.io/badge/Email-lleming1003%40gmail.com-2446C7?style=flat-square&logo=gmail&logoColor=white&labelColor=1D2733)](mailto:lleming1003@gmail.com) or on [![LinkedIn](https://img.shields.io/badge/LinkedIn-lemingli1003-2446C7?style=flat-square&labelColor=1D2733)](https://www.linkedin.com/in/lemingli1003). I'm happy to talk about any project here, including a walkthrough of the private ones.
