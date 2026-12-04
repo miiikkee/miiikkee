@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="210" viewBox="0 0 900 210" role="img" aria-label="Leming Li. AI-native product engineer. I build software with a language model inside it, and the checks that tell you whether it was right.">
+  <rect width="900" height="210" fill="#FFFFFF"/>
+  <text x="32" y="82" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="800" font-size="58" letter-spacing="-1.4" fill="#1D2733">Leming Li</text>
+  <text x="34" y="118" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="500" font-size="19" fill="#5B6573">AI-native product engineer</text>
+  <rect x="32" y="140" width="836" height="2" fill="#1D2733"/>
+  <rect x="600" y="28" width="268" height="88" fill="#EEF2FB"/>
+  <rect x="600" y="28" width="3" height="88" fill="#2446C7"/>
+  <text x="618" y="62" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="800" font-size="30" fill="#2446C7">3/3 · 425</text>
+  <text x="618" y="86" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="600" font-size="12.5" fill="#1D2733">fixes verified by the browser,</text>
+  <text x="618" y="103" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="600" font-size="12.5" fill="#1D2733">agent tasks audited from raw data</text>
+  <text x="32" y="178" font-family="Georgia, serif" font-size="17" fill="#1D2733">I build software with a language model inside it, and the checks that tell you whether it was right.</text>
+</svg>

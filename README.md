@@ -1,23 +1,23 @@
-# Hi, I'm Leming Li
+<img src="./header.svg" alt="Leming Li. AI-native product engineer." width="100%">
 
-I build AI agents and the checks around them: sandboxes, automatic verification, and evaluation. I also build full-stack and mobile products.
+Most of my effort goes into what happens after the model answers. I also build with coding agents every day and hold their output to the same checks. Each project below lists the evidence I can show for it and where that evidence stops.
 
-## Featured work
+### Public work
 
-| Project | What it is | Stack | Status |
-|---|---|---|---|
-| [**ProofLoop**](https://github.com/miiikkee/proofloop) | AI QA agent: reproduces a bug in a cloud browser, patches an isolated copy in a Daytona sandbox, then re-runs the browser checks to prove the fix. Final pass/fail comes from the browser, not the model. | Python · Playwright · Daytona · Bedrock · SurrealDB · Arize | Hackathon prototype |
-| [**AgentChoice**](https://github.com/miiikkee/agentchoice) · [site](https://miiikkee.github.io/agentchoice/) | Exploratory study of paid consideration in autonomous consumer agents: 425 model-driven simulation tasks across 3 experiments, measuring utility and regret. | Python · Inspect AI · Claude | Research report |
-| [**JobTracker**](https://github.com/miiikkee/jobtracker) | Chrome extension that tracks applications, reads Gmail to update their status, and generates interview prep with an LLM. All data stays in the browser. | JavaScript · Chrome MV3 · Gmail OAuth · Claude API | Public, MIT |
-| [**NYC Tennis Finder**](https://github.com/miiikkee/tennis_bot) · [live](https://miiikkee.github.io/tennis_bot/) | Court availability across NYC venues. Hourly GitHub Actions scraping, a cache that keeps the last good data, and a static site. | Python · GitHub Actions · GitHub Pages | Live |
-| [**VaR Model Validation**](https://github.com/miiikkee/VaR-model-validation) | Value-at-Risk backtesting with Kupiec tests and Expected Shortfall. | R | Learning project |
+| Project | What it does | Evidence |
+|---|---|---|
+| [**ProofLoop**](https://github.com/miiikkee/proofloop) | Reproduces a web bug in a cloud browser, has a model patch a sandboxed copy, and reruns the same browser checks. The checks decide pass or fail, not the model. | 3 of 3 recorded runs verified on the first attempt. One demo site, hackathon prototype. |
+| [**AgentChoice**](https://github.com/miiikkee/agentchoice) · [site](https://miiikkee.github.io/agentchoice/) | A study of paid placement in shopping agents: can advertisers buy an agent's attention without hurting the consumer? | 425 simulated tasks, 3 experiments. A relevance floor raised paid picks from 7 to 10 of 75, but utility fell. `audit.py` reproduces every number. |
+| [**JobTracker**](https://github.com/miiikkee/jobtracker) | A Chrome extension from my own job search. It syncs application status from Gmail and writes interview prep for each role. | No server. Data stays in the browser. Read-only Gmail scope. |
+| [**NYC Tennis Finder**](https://github.com/miiikkee/tennis_bot) · [live](https://miiikkee.github.io/tennis_bot/) | Open tennis court slots across New York in one page. | 5 booking systems, refreshed hourly. A failed source keeps its last good data. |
+| [**VaR Model Validation**](https://github.com/miiikkee/VaR-model-validation) | Value-at-Risk backtesting in R: Kupiec test, Expected Shortfall. | Learning project. |
 
-### Private projects (case studies available on request)
+### Private work (walkthroughs on request)
 
-- **TennisMatch iOS**: native SwiftUI client with Sign in with Apple/Google, a generated OpenAPI client, and XCTest/XCUITest in CI.
-- **Our Orbit**: private photo space for couples. Next.js, PostgreSQL and private S3 storage, with a DB-enforced freeze state machine, upload leases and a reconcile job. Its validation report records 13/13 unit, 27/27 integration and 5/5 TLS tests passing.
-- **LIBRA**: Three.js particle-morphing personal site with adaptive render quality. [Live](https://cosmic-portfolio-eta.vercel.app)
+- **Our Orbit**: a private photo space for two people. Next.js, PostgreSQL and private S3 storage. Freezing a space is a state machine enforced by database triggers. Its v0.4.2 report records 13/13 unit, 27/27 integration and 5/5 TLS tests passing.
+- **TennisMatch iOS**: a native SwiftUI client with a typed OpenAPI client, Sign in with Apple and Google, and XCTest/XCUITest in CI. Pre-release.
+- **LIBRA**: a Three.js personal site where a particle field forms a portrait as you scroll. [Live prototype](https://cosmic-portfolio-eta.vercel.app)
 
-## Toolbox
+### Tools
 
-Python · TypeScript · Swift · R · Next.js · React · SwiftUI · PostgreSQL · Three.js · Playwright · LLM APIs (Claude, Bedrock) · Docker · GitHub Actions
+Python, TypeScript, Swift, R · Next.js, React, SwiftUI, FastAPI · PostgreSQL, S3 · Claude API and Bedrock, Inspect AI, Playwright · Docker, GitHub Actions
