@@ -20,4 +20,20 @@ Most of my effort goes into what happens after the model answers. I also build w
 
 ### Tools
 
-Python, TypeScript, Swift, R · Next.js, React, SwiftUI, FastAPI · PostgreSQL, S3 · Claude API and Bedrock, Inspect AI, Playwright · Docker, GitHub Actions
+**Languages**<br>
+<img alt="Python" src="https://img.shields.io/badge/Python-1D2733?style=flat-square&logo=python&logoColor=white"> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-1D2733?style=flat-square&logo=typescript&logoColor=white"> <img alt="Swift" src="https://img.shields.io/badge/Swift-1D2733?style=flat-square&logo=swift&logoColor=white"> <img alt="R" src="https://img.shields.io/badge/R-1D2733?style=flat-square&logo=r&logoColor=white"><br>
+
+**Products**<br>
+<img alt="Next.js" src="https://img.shields.io/badge/Next.js-1D2733?style=flat-square&logo=nextdotjs&logoColor=white"> <img alt="React" src="https://img.shields.io/badge/React-1D2733?style=flat-square&logo=react&logoColor=white"> <img alt="SwiftUI" src="https://img.shields.io/badge/SwiftUI-1D2733?style=flat-square&logo=swift&logoColor=white"> <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-1D2733?style=flat-square&logo=fastapi&logoColor=white"> <img alt="Chrome Extension" src="https://img.shields.io/badge/Chrome%20Extension-1D2733?style=flat-square&logo=googlechrome&logoColor=white"><br>
+
+**AI and testing**<br>
+<img alt="Claude" src="https://img.shields.io/badge/Claude-1D2733?style=flat-square&logo=anthropic&logoColor=white"> <img alt="Amazon Bedrock" src="https://img.shields.io/badge/Amazon%20Bedrock-1D2733?style=flat-square&logo=amazonwebservices&logoColor=white"> <img alt="Playwright" src="https://img.shields.io/badge/Playwright-1D2733?style=flat-square&logo=playwright&logoColor=white"><br>
+
+**Data and ops**<br>
+<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-1D2733?style=flat-square&logo=postgresql&logoColor=white"> <img alt="Docker" src="https://img.shields.io/badge/Docker-1D2733?style=flat-square&logo=docker&logoColor=white"> <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-1D2733?style=flat-square&logo=githubactions&logoColor=white"> <img alt="Vercel" src="https://img.shields.io/badge/Vercel-1D2733?style=flat-square&logo=vercel&logoColor=white"> <img alt="Three.js" src="https://img.shields.io/badge/Three.js-1D2733?style=flat-square&logo=threedotjs&logoColor=white"><br>
+
+### Contact
+
+[![Email](https://img.shields.io/badge/lleming1003%40gmail.com-2446C7?style=flat-square&logo=gmail&logoColor=white)](mailto:lleming1003@gmail.com)
+
+I'm happy to talk about any project here, including a walkthrough of the private ones.
