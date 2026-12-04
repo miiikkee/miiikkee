@@ -4,8 +4,6 @@
 
 I build software with a language model inside it, and the checks that tell you whether it was right: browser tests, sandboxes, audit scripts. I also build with coding agents every day and hold their output to the same checks.
 
-我是李乐明，一名 AI-native 工程师，喜欢自己动手做东西。我花时间最多的地方，是模型给出答案之后：确认它到底对不对。
-
 ## 🛠 What I've built
 
 | Project | What it does | Evidence |
